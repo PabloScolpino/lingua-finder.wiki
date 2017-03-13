@@ -1,1 +1,1 @@
-Welcome to the LinguaFinder wiki!
+Bienvenido a la wiki del LinguaFinder
